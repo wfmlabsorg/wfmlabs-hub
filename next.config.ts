@@ -1,5 +1,6 @@
 import { withPayload } from '@payloadcms/next/withPayload'
 import type { NextConfig } from 'next'
+import { retiredRedirects } from './src/lib/retired'
 
 const nextConfig: NextConfig = {
   // @xenova/transformers (Beacon query embedding, WFM-82) ships ONNX/WASM assets that must not be
@@ -8,10 +9,12 @@ const nextConfig: NextConfig = {
   // Debates retired 2026-06-23 (WFM-74) — old debate URLs redirect to the research surface.
   // Pricing removed 2026-07-15 (hub-032) — operating model being rethought; temporary (307)
   // redirect so inbound links don't 404 and the URL isn't permanently claimed.
+  // OVIX, signals and the travel desk retired 2026-12-24 — see src/lib/retired.ts.
   redirects: async () => [
+    ...retiredRedirects,
     { source: '/debates', destination: '/research', permanent: true },
     { source: '/debates/:slug*', destination: '/research', permanent: true },
-    { source: '/pricing', destination: '/', permanent: false },
+    { source: '/pricing', destination: '/tools', permanent: false },
   ],
   rewrites: async () => ({
     beforeFiles: [

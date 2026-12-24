@@ -223,7 +223,7 @@ export default function SetupPage() {
         return
       }
 
-      router.push('/')
+      router.push('/tools')
     } catch {
       setError('Network error. Please try again.')
       setSaving(false)

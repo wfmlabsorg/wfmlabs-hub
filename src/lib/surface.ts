@@ -80,18 +80,15 @@ export interface SurfaceChrome {
   navLinks: { href: string; label: string }[]
 }
 
+// ROC, Incidents, Briefs, Signals and APIs retired 2026-12-24 — see retired.ts.
 const COMMUNITY_NAV = [
-  { href: '/roc', label: 'ROC' },
-  { href: '/incidents', label: 'Incidents' },
-  { href: '/briefs', label: 'Briefs' },
-  { href: '/signals', label: 'Signals' },
   { href: '/tools', label: 'Tools' },
   { href: '/research', label: 'Research' },
   { href: '/chat', label: 'Chat' },
-  { href: '/data-sources', label: 'APIs' },
   { href: '/members', label: 'Members' },
   { href: '/discussions', label: 'Discussions' },
   { href: '/wiki', label: 'Docs' },
+  { href: 'https://community.wfmlabs.org/', label: 'Community' },
 ]
 
 // Travel-first nav. Same destinations, different emphasis and order — no page
@@ -133,7 +130,7 @@ export const SURFACE_CHROME: Record<Surface, SurfaceChrome> = {
   community: {
     brand: 'WFM Labs',
     mark: 'W',
-    homeHref: '/',
+    homeHref: '/tools',
     title: 'WFM Labs Hub',
     titleTemplate: '%s | WFM Labs Hub',
     description:
