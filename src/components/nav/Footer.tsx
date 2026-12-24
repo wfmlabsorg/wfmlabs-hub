@@ -14,12 +14,12 @@ const DEFAULT_FOOTER_LINKS: FooterGroup[] = [
       { href: '/research', label: 'Research' },
       { href: '/tools', label: 'Tools' },
       // { href: '/articles', label: 'Articles' },  // Suspended
-      { href: '/compass', label: 'Compass' },
     ],
   },
   {
     title: 'Community',
     links: [
+      { href: 'https://community.wfmlabs.org/', label: 'community.wfmlabs.org' },
       { href: '/members', label: 'Members' },
       { href: '/about', label: 'About' },
     ],

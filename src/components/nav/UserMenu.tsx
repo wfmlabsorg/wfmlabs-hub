@@ -217,7 +217,7 @@ export function UserMenu() {
           )}
 
           <button
-            onClick={() => signOut({ callbackUrl: '/' })}
+            onClick={() => signOut({ callbackUrl: '/tools' })}
             style={{
               display: 'block',
               width: '100%',
