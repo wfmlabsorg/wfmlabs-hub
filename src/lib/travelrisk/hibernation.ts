@@ -75,6 +75,36 @@ export const HIBERNATED_SCOUTS: Readonly<Record<string, HibernatedScout>> = {
     reason: 'Travel-lens geopolitics: 19 items in 7 days, none promotable; sentinel still feeds the lane.',
     decided: '2026-10-18', effective: '2026-10-18', roc_commit: 'roc#205',
   },
+  Vector: {
+    scout: 'Vector', worker: 'scout-vector', domain: 'travel',
+    reason: 'Its paid news source, NewsAPI.ai, was cancelled.',
+    decided: '2026-12-27', effective: '2026-12-27', roc_commit: 'roc#221',
+  },
+  Gale: {
+    scout: 'Gale', worker: 'scout-gale', domain: 'weather',
+    reason: 'Its paid news source, NewsAPI.ai, was cancelled.',
+    decided: '2026-12-27', effective: '2026-12-27', roc_commit: 'roc#221',
+  },
+  Mayday: {
+    scout: 'Mayday', worker: 'scout-mayday', domain: 'disaster',
+    reason: 'Its paid news source, NewsAPI.ai, was cancelled.',
+    decided: '2026-12-27', effective: '2026-12-27', roc_commit: 'roc#221',
+  },
+  Picket: {
+    scout: 'Picket', worker: 'scout-picket', domain: 'labor',
+    reason: 'Its paid news source, NewsAPI.ai, was cancelled.',
+    decided: '2026-12-27', effective: '2026-12-27', roc_commit: 'roc#221',
+  },
+  Cipher: {
+    scout: 'Cipher', worker: 'scout-cipher', domain: 'cyber',
+    reason: 'Its paid news source, NewsAPI.ai, was cancelled.',
+    decided: '2026-12-27', effective: '2026-12-27', roc_commit: 'roc#221',
+  },
+  Grid: {
+    scout: 'Grid', worker: 'scout-grid', domain: 'infrastructure',
+    reason: 'Its paid news source, NewsAPI.ai, was cancelled.',
+    decided: '2026-12-27', effective: '2026-12-27', roc_commit: 'roc#221',
+  },
 }
 
 export interface RenamedScout {
