@@ -140,7 +140,7 @@ const AIRPORTS_SQL = `
   LEFT JOIN LATERAL (
     SELECT ao.*
       FROM airport_observations ao
-     WHERE ao.icao = r.icao
+     WHERE ao.icao = r.icao AND ao.observed_at > now() - interval '2 hours' -- the paid sweep ended 2026-12-27: its last rows are not current
      ORDER BY ao.observed_at DESC, ao.id DESC
      LIMIT 1
   ) o ON true

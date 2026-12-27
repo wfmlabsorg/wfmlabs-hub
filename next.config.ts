@@ -11,6 +11,7 @@ const nextConfig: NextConfig = {
   redirects: async () => [
     { source: '/debates', destination: '/research', permanent: true },
     { source: '/debates/:slug*', destination: '/research', permanent: true },
+    { source: '/travelrisk/misery', destination: '/travelrisk', permanent: false },
     { source: '/pricing', destination: '/', permanent: false },
   ],
   rewrites: async () => ({
