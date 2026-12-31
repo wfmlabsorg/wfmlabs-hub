@@ -88,9 +88,9 @@ async function readWebScoutHealth(): Promise<{ status?: string; hibernated?: str
 /** web-scout: crons "0 3,7,11,15,19,23 * * *" — every 4h. */
 const WEB_SCOUT_EXPECTED_MIN = 240
 
-// op-risk cron refreshes frequently; flag if the global score is stale.
-const OPRISK_OK_MIN = 20
-const OPRISK_STALE_MIN = 60
+// The op-risk cron runs every 3 hours: OK through one run, stale after a missed one, down after two.
+const OPRISK_OK_MIN = 200
+const OPRISK_STALE_MIN = 380
 
 function ageMinutes(ts: string | null): number | null {
   if (!ts) return null
