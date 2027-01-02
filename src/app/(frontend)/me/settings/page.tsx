@@ -933,9 +933,8 @@ export default function SettingsPage() {
                       ROC Contributor Network
                     </div>
                     <p style={{ fontSize: '0.8125rem', lineHeight: 1.6, margin: 0, color: 'var(--fg-muted)' }}>
-                      Share your workforce footprint and customer geography so ROC agents can alert you
-                      when incidents — power outages, network disruptions, severe weather — affect your
-                      operations. Contributors get personalized incident notifications matched to their locations.
+                      Incident alerts are no longer sent. You can still record your workforce footprint and
+                      customer geography on your profile, but nothing uses them for alerts.
                     </p>
                   </div>
 
@@ -962,7 +961,7 @@ export default function SettingsPage() {
                         I&apos;d like to participate as an ROC contributor
                       </div>
                       <div style={{ fontSize: '0.75rem', color: 'var(--fg-muted)', marginTop: '0.25rem' }}>
-                        Your data is only used for incident correlation. Control visibility in the Privacy tab.
+                        Control visibility in the Privacy tab.
                       </div>
                     </div>
                   </label>

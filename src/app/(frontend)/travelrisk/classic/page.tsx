@@ -160,7 +160,7 @@ export default async function TravelRiskClassicPage() {
       sql<SweepRow>(`
         WITH s AS (
           SELECT sweep_id, MAX(observed_at) AS observed_at
-          FROM airport_observations GROUP BY sweep_id ORDER BY 2 DESC LIMIT 1
+          FROM airport_observations WHERE observed_at > now() - interval '2 hours' GROUP BY sweep_id ORDER BY 2 DESC LIMIT 1
         )
         SELECT s.sweep_id, s.observed_at,
                COUNT(*) FILTER (WHERE o.status = 'degraded')::text AS degraded,
@@ -171,7 +171,7 @@ export default async function TravelRiskClassicPage() {
         FROM airport_observations o JOIN s ON o.sweep_id = s.sweep_id
         GROUP BY s.sweep_id, s.observed_at`),
       sql<DegradedRow>(`
-        WITH s AS (SELECT sweep_id FROM airport_observations ORDER BY observed_at DESC LIMIT 1)
+        WITH s AS (SELECT sweep_id FROM airport_observations WHERE observed_at > now() - interval '2 hours' ORDER BY observed_at DESC LIMIT 1)
         SELECT o.iata, o.icao, o.status, o.status_reason, o.program_type,
                o.avg_delay_min::text, o.max_delay_min::text, o.departures_cancelled,
                o.observed_at, o.source, o.rule_id, o.rule_version,
@@ -577,8 +577,8 @@ export default async function TravelRiskClassicPage() {
         >
           {!sweepRow ? (
             <GapNotice
-              title="No airport sweep is readable from this surface right now"
-              detail="The observation store (api-060, migration 045) either has no rows yet or could not be queried. Rather than show a calm map of unchecked airports, this panel shows nothing."
+              title="Airport delays are not measured"
+              detail="The paid airport-delay feed ended on 2026-12-27. This is a gap, not an all-clear. FAA programmes still appear on the globe and under live travel disruption."
               owner="API fleet · api-060"
             />
           ) : (

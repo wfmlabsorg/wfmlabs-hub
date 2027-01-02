@@ -309,7 +309,7 @@ export const Members: CollectionConfig = {
           name: 'workforceFootprint',
           type: 'array',
           admin: {
-            description: 'Workforce locations — helps OVIX agents alert you about regional incidents',
+            description: 'Workforce locations (incident alerts are retired)',
             condition: (data) => data?.ovixProfile?.isOvixContributor === true,
           },
           fields: [

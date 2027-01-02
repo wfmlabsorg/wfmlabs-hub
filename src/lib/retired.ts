@@ -1,12 +1,13 @@
 /**
  * RETIRED SURFACES (Ted, 2026-12-24)
  * ----------------------------------------------------------------------------
- * OVIX, the signal/risk pages and the travel desk were discontinued because the
- * feeds behind them cost money. community.wfmlabs.com keeps Tools (and the member
+ * OVIX, the signal/risk pages and the travel desk were discontinued. The paid feeds
+ * and the alerts are off; the free feeds still write to the database, so both purge
+ * crons in vercel.json must keep running. community.wfmlabs.com keeps Tools (and the member
  * pages); its home and every retired page go to the community at community.wfmlabs.org.
  *
  * Page code and data are kept. To restore: drop the path here, put the nav entry
- * back in surface.ts, restore the crons in vercel.json and in wfmlabsorg/roc.
+ * back in surface.ts.
  *
  * Imported by next.config.ts, so keep it free of `@/` imports. API routes are
  * deliberately not redirected.
