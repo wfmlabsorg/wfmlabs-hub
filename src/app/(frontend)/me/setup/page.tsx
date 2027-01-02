@@ -223,7 +223,7 @@ export default function SetupPage() {
         return
       }
 
-      router.push('/')
+      router.push('/tools')
     } catch {
       setError('Network error. Please try again.')
       setSaving(false)
@@ -599,7 +599,7 @@ export default function SetupPage() {
             </button>
 
             <div style={{ textAlign: 'center', marginTop: '1rem' }}>
-              <a href="/" style={{ fontSize: '0.8125rem', color: 'var(--fg-faint)', textDecoration: 'none' }}>
+              <a href="/tools" style={{ fontSize: '0.8125rem', color: 'var(--fg-faint)', textDecoration: 'none' }}>
                 Skip for now
               </a>
             </div>
@@ -640,10 +640,8 @@ export default function SetupPage() {
                 ROC Contributor Network
               </div>
               <p style={{ fontSize: '0.8125rem', lineHeight: 1.6, margin: 0, color: 'var(--fg-muted)' }}>
-                Share your workforce footprint and customer geography so ROC agents can alert you
-                when incidents — power outages, network disruptions, severe weather — affect your
-                operations. Contributors get personalized incident notifications matched to their
-                locations and can validate real-world impact for the community.
+                Incident alerts are no longer sent. You can still record your workforce footprint and
+                customer geography on your profile, but nothing uses them for alerts.
               </p>
             </div>
 
@@ -671,7 +669,7 @@ export default function SetupPage() {
                   I&apos;d like to participate as an ROC contributor
                 </div>
                 <div style={{ fontSize: '0.75rem', color: 'var(--fg-muted)', marginTop: '0.25rem' }}>
-                  Your data is only used for incident correlation. You control visibility in settings.
+                  You control who can see this in settings.
                 </div>
               </div>
             </label>
@@ -760,7 +758,7 @@ export default function SetupPage() {
                 </div>
 
                 <p style={{ fontSize: '0.8125rem', color: 'var(--fg-muted)', lineHeight: 1.5, margin: '0 0 1rem' }}>
-                  Where is your workforce located? This helps agents match incidents to your operations.
+                  Where is your workforce located?
                 </p>
 
                 {/* Footprint cards */}
@@ -1076,7 +1074,7 @@ export default function SetupPage() {
 
             <div style={{ textAlign: 'center', marginTop: '1rem' }}>
               <a
-                href="/"
+                href="/tools"
                 style={{ fontSize: '0.8125rem', color: 'var(--fg-faint)', textDecoration: 'none' }}
               >
                 Skip for now
